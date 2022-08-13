@@ -1,6 +1,6 @@
-1) Si, se cometió una infracción en cuanto a que publicaron datos personales sin autorización.
-2)se ven claramente afectados artículos tales como el N° 5 de la Ley 25.326, donde se remarca que se debe contar con el consentimiento explicito del titular de tales datos, de lo contrario se incurre en un acto ilícito. Se ven comprometidos también los artículos 9, 10 y 11, los cuales hacen referencia a la seguridad de los datos, el deber de confidencialidad y cesión para un fin específico de los mismos, respectivamente.
+1. Si, se cometió una infracción en cuanto a que publicaron datos personales sin autorización.
+2. Se ven claramente afectados artículos tales como el N° 5 de la Ley 25.326, donde se remarca que se debe contar con el consentimiento explicito del titular de tales datos, de lo contrario se incurre en un acto ilícito. Se ven comprometidos también los artículos 9, 10 y 11, los cuales hacen referencia a la seguridad de los datos, el deber de confidencialidad y cesión para un fin específico de los mismos, respectivamente.
 El artículo 8 de la ley 26.388 también se ve vulnerado. "[...] Ilegítimamente proporcionare o revelare a otro información registrada en un archivo o en un banco de datos personales cuyo secreto estuviere obligado a preservar por disposición de la ley."
-3) Podemos dirigirnos de manera virtual al TAD(Tramite A Distancia) y mediante un formulario y adjuntando pruebas digitales comenzar el reclamo. Otra manera es iniciar el trámite de manera presencial en el Ministerio público fiscal en la Oficina especializada en ciberdelito.
-4)Los responsables son el dueño de la veterinaria, el programador y el administrador del servidor.
+3. Podemos dirigirnos de manera virtual al TAD(Tramite A Distancia) y mediante un formulario y adjuntando pruebas digitales comenzar el reclamo. Otra manera es iniciar el trámite de manera presencial en el Ministerio público fiscal en la Oficina especializada en ciberdelito.
+4. Los responsables son el dueño de la veterinaria, el programador y el administrador del servidor.
 Cada uno de los profesionales deberían conocer las leyes que regulan su trabajo.
